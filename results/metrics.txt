@@ -1,0 +1,27 @@
+===================================================
+HAND GESTURE RECOGNITION - CLASSIFIER METRICS REPORT
+===================================================
+Active Pipeline Steps: scaler, rf
+Classifier Algorithm : RandomForestClassifier
+Feature Space        : 63 Dimensions (Wrist-Centered Landmarks)
+Gesture Classes      : Fist, Open Palm, Thumbs Up, Peace, OK
+---------------------------------------------------
+Model Performance Summary:
+  - Accuracy         : 1.0000
+  - Precision (Wtd)  : 1.0000
+  - Recall (Wtd)     : 1.0000
+  - F1 Score (Wtd)   : 1.0000
+---------------------------------------------------
+Algorithm GridSearchCV Comparison (Cross-Validation Accuracy):
+  - Random Forest  : 1.0000
+  - SVM            : 1.0000
+  * Selected Winner  : Random Forest (Best CV Accuracy)
+---------------------------------------------------
+Confusion Matrix:
+           Fist        Open Palm   Thumbs Up   Peace       OK          
+Fist       100         0           0           0           0           
+Open Palm  0           100         0           0           0           
+Thumbs Up  0           0           100         0           0           
+Peace      0           0           0           100         0           
+OK         0           0           0           0           100         
+===================================================
